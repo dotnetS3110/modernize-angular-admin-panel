@@ -1,3 +1,6 @@
+@use "sass:map";
+@use "@angular/material" as mat;
+
 html.blue_theme {
   --mat-sys-primary: rgb(93, 135, 255);
   --mat-sys-primary-fixed-dim: rgb(93, 135, 255, 0.15);
