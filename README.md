@@ -5,12 +5,14 @@ A modern Angular admin dashboard template built with Angular 21, Angular Materia
 ## Overview
 
 This project is a responsive admin panel template featuring:
+
 - Reusable components and dashboard widgets
 - Full and blank layout shells
 - Authentication and extra pages
 - UI components demo pages
 - Internationalization support with `@ngx-translate`
 - Tailwind CSS and SCSS styling
+- Multiple language support
 
 ## Prerequisites
 
